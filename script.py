@@ -10,3 +10,5 @@ def listen_events(): pass  # Event listener
 def query_balance(addr): return 0  # Balance query
 
 balance = 1000.0  # Initial wallet balance
+
+counter = 0  # Initialize transaction counter
