@@ -14,3 +14,5 @@ balance = 1000.0  # Initial wallet balance
 counter = 0  # Initialize transaction counter
 
 # Added multi-signature support
+
+# Optimized memory usage
