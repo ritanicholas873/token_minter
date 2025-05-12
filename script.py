@@ -16,3 +16,5 @@ counter = 0  # Initialize transaction counter
 # Added multi-signature support
 
 # Optimized memory usage
+
+# Fixed compatibility with new chains
