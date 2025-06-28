@@ -18,3 +18,5 @@ counter = 0  # Initialize transaction counter
 # Optimized memory usage
 
 # Fixed compatibility with new chains
+
+def rollback(): pass  # Rollback function
